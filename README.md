@@ -182,7 +182,7 @@ Because `wasm/sculta.wasm` is a **~0.8 MB zero-import WebAssembly module** (zero
 |---|---|---|
 | **Edge & Browsers** | Cloudflare Workers, Vercel Edge, Netlify Edge, Deno Deploy, Supabase Edge Functions, Fastly Compute, Chrome/Safari/Firefox | Zero-boilerplate on Cloudflare Workers (`workerd` auto-imports `sculta.wasm`); `sculta-3d/edge` + `sculta-3d/sculta.wasm` (or `fetch()`) everywhere else |
 | **Serverless & Containers** | AWS Lambda (`x86_64` & Graviton `aarch64`), ECS/Fargate, App Runner, Cloudflare Containers, Google Cloud Run, Fly.io, Azure, Railway, Render | `npm install sculta-3d` on Node runtimes, static `musl` binary, or the `< 5 MB` `FROM scratch` [`Dockerfile`](Dockerfile) (`sculta-server`) |
-| **Agent VMs & Notebooks** | `boat.dev`, Modal, E2B, Daytona, Google Colab, Kaggle, Codespaces, Gitpod | `npx -y sculta-3d`, `cargo build --release`, or static Linux binary |
+| **Agent VMs & Notebooks** | `boat.dev`, Modal, E2B, Daytona, TestMu Embody, Google Colab, Kaggle, Codespaces, Gitpod | `npx -y sculta-3d`, `cargo build --release`, or static Linux binary |
 | **No-Network Sandboxes** | ChatGPT VM (Code Interpreter / Custom GPTs), air-gapped AWS Lambda & containers | Upload `sculta-sandbox-linux-x86_64.zip` from GitHub Releases (static `sculta` + zero-dep [`sandbox/sculta.py`](sandbox/sculta.py) + `SKILL.md`) |
 
 ### Cloudflare Workers / Edge / Browsers
